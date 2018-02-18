@@ -7,20 +7,24 @@ This guide will show you how to migrate all your passwords from LastPass into Va
 
 ## Step 1: Dump your passwords from LastPass
 
-Go to [lastpass.com](https://lastpass.com/) and log into your account. In the menu on the left select "More Options" then "Advanced" and then click on "Export".
+Go to [lastpass.com](https://lastpass.com/) and log into your account.
+
+Once you are logged into your vault, go to "More Options" in the menu on the left then "Advanced" and then click on "Export".
+
+![LastPass menu entry to export passwords](/lbarman/vaultage/blob/master/resources/lastpass_export.png?raw=true)
+
 
 You will be prompted your master password again and then you will be shown a list of all your passwords. Select **all the text** and paste it in a file.
 
 **warning:** You need to copy and paste the text of the export page into a text document. The file you get from saving the page from your browser cannot be imported in Vaultage.
 
-![LastPass menu entry to export passwords](/lbarman/vaultage/blob/master/resources/lastpass_export.png?raw=true)
 
 ## Step 2: Upload your passwords to Vaultage
 
 Log into your Vaultage instance using the `auth` command.
 
-Type `import-csv` to import the passwords. Vaultage will open a file selection dialog. Chose the file you saved in step 1.
-Once you've selected the file, you will be prompted a series of questions to help Vaultage figure out how to import your passwords. The answers should be pre-filled in which case all you don't need to type anything, just validate each answer by pressing the Enter key.
+Type `import-csv` to import the passwords. Vaultage will open a file selection dialog. Chose the file you saved in step 1.  
+Once you've selected the file, you will be asked a few questions to help Vaultage figure out how to import your passwords. The answers should be pre-filled in which case all you don't need to type anything, just validate each answer by pressing the Enter key.
 
 ![Screenshot of the csv-import in Vaultage](/lbarman/vaultage/blob/master/resources/lastpass_csv_import.png?raw=true)
 
