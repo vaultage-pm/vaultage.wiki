@@ -11,7 +11,7 @@ Go to [lastpass.com](https://lastpass.com/) and log into your account.
 
 Once you are logged into your vault, go to "More Options" in the menu on the left then "Advanced" and then click on "Export".
 
-![LastPass menu entry to export passwords](/lbarman/vaultage/blob/master/resources/lastpass_export.png?raw=true)
+[![LastPass menu entry to export passwords](/lbarman/vaultage/blob/master/resources/lastpass_export.png?raw=true)](/lbarman/vaultage/blob/master/resources/lastpass_export.png?raw=true)
 
 
 You will be prompted your master password again and then you will be shown a list of all your passwords. Select **all the text** and paste it in a file.
