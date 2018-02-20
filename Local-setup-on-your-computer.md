@@ -1,6 +1,6 @@
 This guide explains how to set up Vaultage on your own computer for a local usage.
 
-Note that Vaultage is mainly made to run on a private server such that it can be accessed by its users from anywhere. If you run it locally, you will not be able to access your passwords from another device.
+Note that Vaultage is mainly made to run on a private server such that you can access it from anywhere. If you run it locally, you will not be able to access your passwords from another device.
 
 **Duration**: 10 minutes  
 **Difficulty**: [easy](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
