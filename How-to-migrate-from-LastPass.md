@@ -2,7 +2,7 @@
 
 This guide will show you how to migrate all your passwords from LastPass into Vaultage. If you haven't done so already, you should deploy Vaultage to your server.
 
-**Reading time**: 5 minutes  
+**Duration**: 5 minutes  
 **Difficulty**: easy
 
 ## Step 1: Dump your passwords from LastPass
