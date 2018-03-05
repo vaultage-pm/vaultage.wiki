@@ -61,17 +61,17 @@ vaultage-server
 
 It will show something like "Server is listening on port 3000".
 
-If it shows an error like "Error: listen EADDRINUSE :::3000", then the server may already be running or something else may be using that port.
-**TODO**: _add option to chose the port on which vaultage runs otherwise you're f-ed_
+If it shows an error like "Error: listen EADDRINUSE :::3000", then the server may already be running or something else may be using that port. If another service is using port 3000 you may start vaultage on another port using the `-p` option.  
+For instance: `vaultage-server -p 3001` (remember to use this number instead of 3000 to access the web interface)
 
 
 If it worked, open your web browser and navigate to [http://localhost:3000](http://localhost:3000). You're in! Go to the [TODO: usage guide] to find out how to use your next-gen password manager.
 
 ## Backups & Restore (**important!**)
 
-Vaultage creates files in `~/.vaultage` (a folder named `.vaultage` inside your home folder, that is: `/Users/username/.vaultage` on MacOS, `C:\Users\username\.vaultage` on Windows and `/home/username/.vaultage` on linux). You should back up those files from time to time and save them to a secure storage like a USB stick or dropbox (**TODO: It's actually not a bad idea to use vaultage with dropbox. Heck why didn't we do a native CLI with a database file in a synced folder???**). If those files are lost, all your passwords are lost as well. However if bad guys find those files, they won't be able to steal your passwords unless they also know your master password (which should be a strong password). **TODO: @lbarman , @christophetd : How long would it take to crack the database file?**
+Vaultage creates files in `~/.vaultage` (a folder named `.vaultage` inside your home folder, that is: `/Users/username/.vaultage` on MacOS, `C:\Users\username\.vaultage` on Windows and `/home/username/.vaultage` on linux). You should back up those files from time to time and save them to a secure storage like a USB stick or dropbox. If those files are lost, all your passwords are lost as well. However if bad guys find those files, they won't be able to steal your passwords unless they also know your master password (which should be a strong password).
 
-To restore a Vaultage backup, simply do the opposite: Copy the saved files back into `~/.vaultage`, making sure you replace the files there or create the folder if it is not there yet.
+To restore a Vaultage backup, simply do the opposite: Copy the saved files back into `~/.vaultage`, making sure you replace any file already in that folder or create it if it does not exist.
 
 
 
