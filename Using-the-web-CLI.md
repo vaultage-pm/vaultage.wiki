@@ -3,7 +3,7 @@
 This guide shows you how to use the default UI that comes with Vaultage. Feel free to skip to the Advanced [TODO: link] section if you are already comfortable with the basics.
 
 **Duration**: 5 minutes  
-**Difficulty**: easy
+**Difficulty**: [easy](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
 
 ## Getting started
 
