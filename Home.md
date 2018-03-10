@@ -2,6 +2,7 @@ Welcome to the vaultage wiki!
 
 ## Guides
 
+- [Using the command line interface](https://github.com/lbarman/vaultage/wiki/Using-the-web-CLI) (**easy**)
 - [How to setup Vaultage locally on your computer](https://github.com/lbarman/vaultage/wiki/Local-setup-on-your-computer) (**easy**)
 - [How to migrate from LastPass](https://github.com/lbarman/vaultage/wiki/How-to-migrate-from-LastPass) (**easy**)
 
