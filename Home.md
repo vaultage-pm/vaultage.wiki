@@ -1,7 +1,5 @@
 Welcome to the vaultage wiki!
 
-You will find 
-
 ## About Vaultage
 
 Vaultage is a secure, self-hosted password manager. It was written by computer science students who were unsatisfied with the current solutions available.
