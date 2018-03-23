@@ -5,6 +5,15 @@ This guide shows you how to use the default UI that comes with Vaultage. Feel fr
 **Duration**: 5 minutes  
 **Difficulty**: [easy](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
 
+## Outline
+
+- [Getting started](#getting-started)
+- [Practical tips](#tips)
+- [Advanced usage](#advanced)
+  - [Changing the master password](#changing-the-master-password)
+  - [Setting a session timeout](#setting-a-session-timeout)
+- [Configuration settings](#configuration-settings)
+
 ## Getting started
 
 We assume you have a working deployment of Vaultage. Open a browser tab to the URL where you deployed Vaultage so you can follow along.
@@ -76,7 +85,16 @@ Use the `pwd` command to do so. **You should [do a backup](https://github.com/lb
 
 ![Changing the master password](/lbarman/vaultage/blob/master/resources/change_pwd.gif?raw=true)
 
-### Configuration
+### Setting a session timeout
+
+You may be worried about keeping a tab open with all your secrets accessible. Fear not for you can set a timeout after which the tab clears all information and logs yourself out automatically. This way you can ensure that if you mistakenly leave your computer unattended and unlocked your computer won't just show anyone all of your secrets!
+
+Use the `session_timeout` config setting:
+```
+config set session_timeout 100s
+```
+
+## Configuration settings
 
 The web cli allows you to save some local configuration settings for your convenience. The config is stored in your browser and anyone with access to your browser can read and write your configuration.
 
@@ -93,3 +111,16 @@ If you do not want to type your username each time you authenticate, you can set
 Sets the default host to connect to. The default host is the one used when the `auth` command is invoked without arguments. If this value is not set, then the address from which the webui was loaded is used instead.
 
 ![default_hostname config](/lbarman/vaultage/blob/master/resources/config_hostname.gif?raw=true)
+
+#### `session_timeout` : Session timeout duration
+
+Sets the time in seconds (s), minutes (m) or hours (h) after which your Vaultage session expires. Setting a value of 0 or clearing this config causes the session to never expire. It is a good idea to set this value to one or two minutes.
+
+examples:
+```sh
+config set session_timeout 2m   # sets the timeout duration to two minutes
+config set session_timeout 120s # same as above
+
+config clear session_timeout # Disables session timeout
+config set session_timeotu 0 # Also disables session timeout
+```
