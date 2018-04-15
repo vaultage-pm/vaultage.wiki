@@ -31,7 +31,7 @@ We provide a handful of guides to help you set up and use Vaultage. Feel free to
 Each guide has a difficulty indicator. We describe below the technical requirements necessary to complete a guide of each difficulty level with ease:
 
 - **easy**: If you are reading this guide, you already know enough to follow along.
-- **medium**: You know the basic principles of the linux command line. Don't lose hope is that's not your case, learning the command line is way easier than it seems: in well under an hour you will have acquired a useful skill for life. A quick google search for "linux command line for beginners" returns [plenty](https://maker.pro/education/basic-linux-commands-for-beginners) [useful](https://ryanstutorials.net/linuxtutorial/) [tutorials](https://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything).
+- **medium**: You know the basic principles of the linux command line. Don't lose hope if that's not your case, learning the command line is way easier than it seems: in well under an hour you will have acquired a useful skill for life. A quick google search for "linux command line for beginners" returns [plenty](https://maker.pro/education/basic-linux-commands-for-beginners) [useful](https://ryanstutorials.net/linuxtutorial/) [tutorials](https://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything).
 You may also have to have access to a private server to follow some **medium** tutorials.
 - **hard**: `npm`, `apt`, `docker`, `nginx` and `ssl` reads like your _menu du jour_ rather than obscure incantations.
 
