@@ -1,12 +1,13 @@
-**Work in progress notice: This guide is a work in progress and we haven't tested it yet.**
-
 ## Overview
 
-This guide demonstrates how to properly install Vaultage on a linux server, with SSL encryption and backups. We will assume you have access to a debian distribution (Ubuntu works as well).
+Vaultage is meant to be installed on a private server. This guide shows one way to install Vaultage on such server, with SSL encryption and backups. We will assume you have SSH access to a debian distribution (Ubuntu works as well).
 
-**Duration**: TODO minutes  
+**Duration**: 30 minutes  
 **Difficulty**: [medium](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
 
+## Prerequisites
+
+You need ssh access to a linux server. The server should be reachable with http and https as well.
 
 ## Vaultage
 
@@ -14,9 +15,9 @@ The first step consists in installing Vaultage itself. We will use Docker to ins
 
 ### Installing Docker
 
-Some hosting provider now offer to create virtual servers with docker pre-installed. If that is not the case, then you will have to install it as explained [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
+Some hosting provider now offer to create virtual servers with Docker pre-installed. If that is not your case, then you will have to install Docker as explained [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
 
-Alternatively, you can install Vaultage using NodeJS as explained in [this guide](https://github.com/lbarman/vaultage/wiki/Local-setup-on-your-computer). However, using Docker has many advantages among which is that Docker will take care to start Vaultage when the server boots or restart it when it stops working.
+If you do not want to use Docker, you can install Vaultage using NodeJS as explained in [this guide](https://github.com/lbarman/vaultage/wiki/Local-setup-on-your-computer). However the instructions we provide in the present guide are specific to a Docker based setup.
 
 ### Installing Vaultage
 
@@ -53,7 +54,7 @@ First, install nginx:
 sudo apt-get install nginx
 ```
 
-You can check that it is working by navigating to your server url over http.
+You can check that it is working by navigating to http://address-of-your-server .
 
 We want to get rid of the default page though so disable the default configuration like this:
 
@@ -80,14 +81,14 @@ export VAULTAGE_DOMAIN="vaultage.mywebsite.perso"
 Now we will copy the configuration file to the nginx configuration folder and activate it:
 
 ```
-sudo envsubst < sample-nginx-config > /etc/nginx/sites-available/vaultage
+DOLLAR=\$ sudo -E sh -c "envsubst < sample-nginx-config > /etc/nginx/sites-available/vaultage"
 sudo ln -s ../sites-available/vaultage /etc/nginx/sites-enabled/vaultage
 ```
 
 Create the follwing directory which we will use in the next section:
 ```
 sudo mkdir -p "/var/www/letsencrypt/vaultage"
-sudo chown www-data:www-data "/var/letsencrypt/vaultage"
+sudo chown www-data:www-data "/var/www/letsencrypt/vaultage"
 ```
 
 And then reload nginx:
@@ -101,22 +102,42 @@ This will not do anything right now, but it will allow you to serve vaultage ove
 
 To generate the SSL certificate, we will use [certbot](https://certbot.eff.org/). Install it according to the documentation then continue reading this guide.
 
+### Install certbot
+
+If you are on **Debian Jessie**, run:
+```
+sudo sh -c "echo 'deb http://ftp.debian.org/debian jessie-backports main' >> /etc/apt/sources.list"
+sudo apt-get update
+sudo apt-get install certbot -t jessie-backports
+```
+
+**Otherwise**, follow the instructions on [certbot's official website](https://certbot.eff.org/).
+
+### Generate a certificate
+
 Then generate your SSL certificate using the following command:
 
 ```
-sudo certbot certonly --webroot -w /var/www/letsencrypt/vaultage -d VAULTAGE_DOMAIN
+sudo certbot certonly --webroot -w /var/www/letsencrypt/vaultage -d $VAULTAGE_DOMAIN
 ```
 
-Once the certificate has been generated, you need to instruct nginx to use it. Open `/etc/nginx/sites-available/vaultage` and follow the instructions in the file.
+Next, you need to **instruct nginx to use your newly created certificate**. Open _/etc/nginx/sites-available/vaultage_ and follow the instructions in the file. `sudo nano /etc/nginx/sites-available/vaultage`
 
-Once you've modified the file, reload nginx:
+**Once you have finished modifying the file**, reload nginx:
 
 ```
 sudo service nginx reload
 ```
 
-And navigate to your hostname using HTTP**S**.
+And navigate to your server using HTTP**S** ( http://address-of-your-server ).
+
+Congratulations! You now have a basic setup of Vaultage. In the next sections, we will show you how to set up a firewall to enhance your security and then we give you an example of a backup mechanism so your passwords are secured somewhere.
 
 ## Backup
 
 TODO
+
+- Create a shell script which zips the contents of vaultage's data dir and sends it to some cloud backup (s3 for instance)
+- Create a shell script which lists the available backups
+- Create a shell script which retrieves the backup, unzips it and replaces Vaultage's storage dir with the new contents
+- Provide instructions to configure a cron to launch the backup script periodically.
