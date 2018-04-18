@@ -65,7 +65,7 @@ If it shows an error like "Error: listen EADDRINUSE :::3000", then the server ma
 For instance: `vaultage-server -p 3001` (remember to use this number instead of 3000 to access the web interface)
 
 
-If it worked, open your web browser and navigate to [http://localhost:3000](http://localhost:3000). You're in! Go to the [TODO: usage guide] to find out how to use your next-gen password manager.
+If it worked, open your web browser and navigate to [http://localhost:3000](http://localhost:3000). You're in! Go to the [usage guide](https://github.com/lbarman/vaultage/wiki/Using-the-web-CLI) to find out how to use your next-gen password manager.
 
 ## Backups & Restore (**important!**)
 
