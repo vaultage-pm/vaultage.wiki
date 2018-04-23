@@ -1,4 +1,4 @@
-Welcome to the vaultage wiki!
+Welcome to the Vaultage wiki!
 
 ## About Vaultage
 
