@@ -6,7 +6,7 @@ Vaultage is a _secure_*, self-hosted password manager. It uses client-side encry
 
 We built Vaultage because no other solution was fulfilling our set of requirements (self-hosted/multi-devices/local encryption/open source).
 
-_* we are aware that this means nothing_
+_* we are aware that "secure" means nothing_
 
 ### Why use Vaultage?
 
