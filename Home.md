@@ -2,7 +2,7 @@ Welcome to the Vaultage wiki!
 
 ## About Vaultage
 
-Vaultage is a _secure_*, self-hosted password manager. It uses client-side encryption, meaning that your passwords never leave your computer in plaintext.
+Vaultage is a _secure_* open-source password manager. It uses client-side encryption, meaning that your passwords never leave your computer in plaintext.
 
 We built Vaultage because no other solution was fulfilling our set of requirements (self-hosted/multi-devices/local encryption/open source).
 
