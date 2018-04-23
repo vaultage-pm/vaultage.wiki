@@ -12,7 +12,7 @@ _* we are aware that "secure" means nothing_
 
 Vaultage offers the following features:
 
-- **Full client-side encryption**: Your passwords never leave your computer in plaintext, they always encrypted in transit and when stored.
+- **Full client-side encryption**: Your passwords never leave your computer in plaintext, they are always encrypted in transit and when stored.
 - **Accessible from any device**: You can access your passwords from anywhere and any device! No app, no setup, just a web browser is enough
 - **Self-hosted**: You have full control over your data. Deploy it on any VPS in a few commands.
 - **Open source**: Vaultage is free, open source, and relies on battle tested encryption primitives. See a bug ? Tell us !
