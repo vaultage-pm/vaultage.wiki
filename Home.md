@@ -21,11 +21,11 @@ Vaultage offers the following features:
 
 We provide a handful of guides to help you set up and use Vaultage. Feel free to file an issue if you cannot find what you are looking for.
 
-- [Using the command line interface](https://github.com/lbarman/vaultage/wiki/Using-the-web-CLI) (**easy**)
-- [How to setup Vaultage locally on your computer](https://github.com/lbarman/vaultage/wiki/Local-setup-on-your-computer) (**easy**)
-- [How to setup Vaultage on a linux server](https://github.com/lbarman/vaultage/wiki/Setting-up-on-a-linux-server) (**medium**)
+- [Using the command line interface](https://github.com/vaultage-pm/vaultage/wiki/Using-the-web-CLI) (**easy**)
+- [How to setup Vaultage locally on your computer](https://github.com/vaultage-pm/vaultage/wiki/Local-setup-on-your-computer) (**easy**)
+- [How to setup Vaultage on a linux server](https://github.com/vaultage-pm/vaultage/wiki/Setting-up-on-a-linux-server) (**medium**)
 
-- [How to migrate from LastPass](https://github.com/lbarman/vaultage/wiki/How-to-migrate-from-LastPass) (**easy**)
+- [How to migrate from LastPass](https://github.com/vaultage-pm/vaultage/wiki/How-to-migrate-from-LastPass) (**easy**)
 
 
 ### Difficulty levels
