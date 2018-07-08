@@ -3,7 +3,7 @@
 Vaultage is meant to be installed on a private server. This guide shows one way to install Vaultage on such server, with SSL encryption and backups. We will assume you have SSH access to a debian distribution (Ubuntu works as well).
 
 **Duration**: 30 minutes  
-**Difficulty**: [medium](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
+**Difficulty**: [medium](https://github.com/vaultage-pm/vaultage/wiki#difficulty-levels)
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ The first step consists in installing Vaultage itself. We will use Docker to ins
 
 Some hosting provider now offer to create virtual servers with Docker pre-installed. If that is not your case, then you will have to install Docker as explained [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
 
-If you do not want to use Docker, you can install Vaultage using NodeJS as explained in [this guide](https://github.com/lbarman/vaultage/wiki/Local-setup-on-your-computer). However the instructions we provide in the present guide are specific to a Docker based setup.
+If you do not want to use Docker, you can install Vaultage using NodeJS as explained in [this guide](https://github.com/vaultage-pm/vaultage/wiki/Local-setup-on-your-computer). However the instructions we provide in the present guide are specific to a Docker based setup.
 
 ### Installing Vaultage
 
@@ -67,7 +67,7 @@ sudo rm /etc/nginx/sites-enabled/default
 Get the sample configuration file using wget:
 
 ```
-wget https://raw.githubusercontent.com/lbarman/vaultage/master/resources/sample-nginx-config
+wget https://raw.githubusercontent.com/vaultage-pm/vaultage/master/resources/sample-nginx-config
 ```
 
 Now set your domain name in an environment variable called "VAULTAGE_DOMAIN". For instance if you want to host vaultage on `vaultage.mywebsite.perso`, then type:
