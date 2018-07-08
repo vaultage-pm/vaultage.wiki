@@ -3,7 +3,7 @@ This guide explains how to set up Vaultage on your own computer for a local usag
 Note that Vaultage is mainly made to run on a private server such that you can access it from anywhere. If you run it locally, you will not be able to access your passwords from another device.
 
 **Duration**: 10 minutes  
-**Difficulty**: [easy](https://github.com/lbarman/vaultage/wiki#difficulty-levels)
+**Difficulty**: [easy](https://github.com/vaultage-pm/vaultage/wiki#difficulty-levels)
 
 
 ## Installing node.js
@@ -65,7 +65,7 @@ If it shows an error like "Error: listen EADDRINUSE :::3000", then the server ma
 For instance: `vaultage-server -p 3001` (remember to use this number instead of 3000 to access the web interface)
 
 
-If it worked, open your web browser and navigate to [http://localhost:3000](http://localhost:3000). You're in! Go to the [usage guide](https://github.com/lbarman/vaultage/wiki/Using-the-web-CLI) to find out how to use your next-gen password manager.
+If it worked, open your web browser and navigate to [http://localhost:3000](http://localhost:3000). You're in! Go to the [usage guide](https://github.com/vaultage-pm/vaultage/wiki/Using-the-web-CLI) to find out how to use your next-gen password manager.
 
 ## Backups & Restore (**important!**)
 
