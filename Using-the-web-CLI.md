@@ -122,5 +122,5 @@ config set session_timeout 2m   # sets the timeout duration to two minutes
 config set session_timeout 120s # same as above
 
 config clear session_timeout # Disables session timeout
-config set session_timeotu 0 # Also disables session timeout
+config set session_timeout 0 # Also disables session timeout
 ```
